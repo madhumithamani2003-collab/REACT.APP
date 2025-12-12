@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.DS_Store
+.vscode/
+/.cache/
+node_modules/.cache/
+node_modules/.cache/gh-pages/
